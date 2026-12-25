@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Youtube Distraction Ad Blocker",
+  "version": "1.0",
+  "description": "Removes YouTube ad banners, shorts, hides comments, and cleans up the sidebar.",
+  "content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
