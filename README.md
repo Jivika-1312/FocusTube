@@ -55,3 +55,10 @@ FocusTube/
 
 The goal of FocusTube is to reduce unnecessary distractions on YouTube and provide a simpler browsing experience.
 
+## Disclaimer
+
+FocusTube is an independent browser extension and is not affiliated with, endorsed by, or associated with YouTube or Google.
+
+YouTube and all related trademarks, videos, thumbnails, and other content belong to their respective owners.
+
+Screenshots included in this repository are used solely to demonstrate the functionality of FocusTube.
