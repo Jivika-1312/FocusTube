@@ -65,8 +65,8 @@ Screenshots included in this repository are used solely to demonstrate the funct
 ## Screenshots
 
 ### Before
-![Before](screenshot_before.jpeg)
+![Before](screenshots/screenshot_before.jpeg)
 
 ### After
-![After](screenshot_1.jpeg)
-![After](screenshot_2.jpeg)
+![After](screenshots/screenshot_1.jpeg)
+![After](screenshots/screenshot_2.jpeg)
