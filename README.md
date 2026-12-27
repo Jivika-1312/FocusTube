@@ -60,3 +60,13 @@ FocusTube is an independent browser extension and is not affiliated with, endors
 YouTube and all related trademarks, videos, thumbnails, and other content belong to their respective owners.
 
 Screenshots included in this repository are used solely to demonstrate the functionality of FocusTube.
+
+
+## Screenshots
+
+### Before
+![Before](screenshot_before.jpeg)
+
+### After
+![After](screenshot_1.jpeg)
+![After](screenshot_2.jpeg)
