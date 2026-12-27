@@ -30,7 +30,6 @@ FocusTube/
 ├── manifest.json
 ├── content.js
 ├── README.md
-└── LICENSE
 ```
 
 ## Installation
